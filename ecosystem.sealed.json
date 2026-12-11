@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-healthcare-event-ledger",
+  "iv": "8iSKpgOMjMEkO4dj",
+  "authTag": "BvIhTqrAPBkk-oY7jb1R-g",
+  "ciphertext": "g0gPsMg5q4kQGcWEeeiQeYX-6CI-eTyPaLOyFsGk3ak7juoWQ2zfPEhUtJRi0RzlWndEL7trqqd6hs2753c3OCY40S9tl5Q_GfcnOQvq8TdV1q1ROXOniO3hENzcVyGVLeKSuz0h848wMCQOVUCrzQlmAfcjJyMqK8nSEsPzZjnRO3XiU8V8bf6hxuiw5lnh-RTnUGFPns0X04AnxwCbJIarcI_DDPOI53LAQEOtUduAUOgvqXz2N6QX_8tPzfUiGMeaQJwfBeMcEkSf8DdhdDNnZpar4YNHNshEfe_df1Vbaj-EeGiH1KxdsN9srTvWH-m1BDahCbhtHGwYLtayuEoHTZG2dBhI-qORXWIUcfQ3ANWslnv43PHFKPUfytd5IIvjrzhDpRjkCo8NcmkvlTlk8cNDVxFz0R_9wJRTxU-kkEyL-xzDBYDda8QYumKtGWbjyDUr7xl5n4JpaXey0yBWeY10E2GgSQW-2Oiq78Bn3jNLziONjfWNBTaqrpFA9RbfcItl8ey_dJXYWoUxePV4xZjPdCd7Qnoa-hsBRbnC9zawvUqOLn1prxs2-TVV8kUMIwsddNt5wDr7_qZzM5yiWtSIGwpq1YcONU-CXcsTkeEEdpyTV31_UA4nzYD4eJ2RRJ3usAJVaRL6hYzrsnN7CT3_PnWVndTCy99ozcJEC0k_6BhQx7Ycp3wLu5NliE-ifbNoL5MzfkcXTX2STGhzlsSLEzICZVWmT2YmK_TUxHQnd3VkdeabeXvfjUis_5gjrsF9Xg",
+  "encryptedAt": "2026-12-11T08:06:18.164Z"
+}
